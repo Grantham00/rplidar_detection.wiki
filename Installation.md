@@ -29,6 +29,7 @@ Copy the following block and paste it into the terminal with CTRL-Shift-V
 Done!
 
 ## Installing Python Dependencies
+**Prerequisite: Python (installed by default in Ubuntu)**
 
 Python is installed by default in Ubuntu 18.04
 
