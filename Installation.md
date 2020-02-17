@@ -1,8 +1,10 @@
 # Installation
-This page will take you through the basics of installing ROS as well as the python dependencies required for the rplidar_detection script.
+This page will take you through the basics of installing ROS as well as the python dependencies required for the rplidar_detection script. 
 
 ## Installing ROS
 **Prerequisite: Ubuntu 18.04 ("Bionic Beaver")**
+
+This should already be set up on the KSU Makerspace machine.
 
 This script is built with ROS Melodic in mind. [The official installation guide can be found here.](http://wiki.ros.org/melodic/Installation/Ubuntu) Here's the abridged version:
 
