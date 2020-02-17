@@ -60,3 +60,5 @@ Now catkin_make
 Copy the following block and paste it into the terminal with CTRL-Shift-V
 
     catkin_make
+
+Done!
