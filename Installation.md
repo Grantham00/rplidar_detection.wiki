@@ -39,3 +39,23 @@ Copy the following block and paste it into the terminal with CTRL-Shift-V
     sudo apt-get install python-numpy python-scipy python-matplotlib ipython ipython-notebook python-pandas python-sympy python-nose
 
 Done!
+
+## Installing RPLIDAR ROS Driver
+
+**Prerequisites: ROS installed in Ubuntu**
+
+Open a terminal and use the following command to change the directory to /home/catkin_ws/src
+
+Copy the following block and paste it into the terminal with CTRL-Shift-V
+
+    cd ~/home/catkin_ws/src
+
+Now that you're here, clone the RPLIDAR Github repository 
+
+    git clone https://github.com/robopeak/rplidar_ros.git
+
+Now catkin_make
+
+Copy the following block and paste it into the terminal with CTRL-Shift-V
+
+    catkin_make
