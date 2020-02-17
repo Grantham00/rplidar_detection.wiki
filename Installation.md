@@ -4,7 +4,7 @@ This page will take you through the basics of installing ROS as well as the pyth
 ## Installing ROS
 **Prerequisite: Ubuntu 18.04 ("Bionic Beaver")**
 
-This should already be set up on the KSU Makerspace machine.
+Note: This should already be set up on the KSU Makerspace machine.
 
 This script is built with ROS Melodic in mind. [The official installation guide can be found here.](http://wiki.ros.org/melodic/Installation/Ubuntu) Here's the abridged version:
 
@@ -33,6 +33,9 @@ Done!
 ## Installing Python Dependencies
 **Prerequisite: Python (installed by default in Ubuntu)**
 
+Note: This should already be set up on the KSU Makerspace machine.
+
+
 Python is installed by default in Ubuntu 18.04
 
 Python packages are additional libraries and extensions that can be downloaded and implemented in your code. Rospy is installed when ROS is installed. Numpy and Matplotlib are included in the Sceintific Python Distribution. Others are standard and builtin.
@@ -46,6 +49,10 @@ Done!
 ## Installing RPLIDAR ROS Driver
 
 **Prerequisites: ROS installed in Ubuntu**
+
+Note: This should already be set up on the KSU Makerspace machine.
+
+
 
 Open a terminal and use the following command to change the directory to /home/catkin_ws/src
 
