@@ -27,6 +27,8 @@ Open a new terminal and run the following command if your device is A1/A2:
 
 If it's the A3:
 
+     roslaunch rplidar_ros rplidar_a3.launch
+
 The rplidar device should start spinning. Let's look at the data directly from the terminal:
 
 Open a new terminal and run
