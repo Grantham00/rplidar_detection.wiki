@@ -1,14 +1,22 @@
 # Installation
-This page will take you through the basics of installing ROS as well as the python dependencies required for the rplidar_detection script. 
+This page will take you through the basics of installing ROS as well as the python dependencies required for the rplidar_detection script. The prerequisite for this guide is a working installation of Ubuntu 18.04 "Bionic Beaver". If using a different version of Ubuntu, be sure to install the correct version of ROS. 
 
 ## Installing ROS
 **Prerequisite: Ubuntu 18.04 ("Bionic Beaver")**
 
-Note: This should already be set up on the KSU Makerspace machine.
+Note: This should already be set up on the KSU Makerspace computer.
+
+#What is ROS?
+
+http://wiki.ros.org/ROS/Introduction
+
+ROS stands for Robot Operating System. It is a collection of frameworks and tools for robotics software. Among other features, it has a message transport layer that is useful for our purposes. Put simply, ROS allows a sensor (or say, thirty sensors!) to  continuously publish a stream of data that can be accessed by other processes. This enables the creation of more complex robot software than what can be achieved on a microcontroller such as Arduino. [Read more about ROS on the official ROS Wiki.](http://wiki.ros.org/)
 
 This script is built with ROS Melodic in mind. [The official installation guide can be found here.](http://wiki.ros.org/melodic/Installation/Ubuntu) Here's the abridged version:
 
-Start with an apt-get update and upgrade.
+Start with an apt-get update and upgrade. This will ensure that the packages on your system are up to date:
+
+HINT: The terminal can be found in the app drawer under "Utilities". Alternatively, a terminal can be opened with the shortcut CTRL-ALT-T.
 
 Copy the following block and paste it into the terminal with CTRL-Shift-V. These are two individual commands, however the "&& \ " runs the next line upon the completion of each command.
 
