@@ -1,12 +1,12 @@
 # Installation
-This page will take you through the basics of installing ROS as well as the python dependencies required for the rplidar_detection script. The prerequisite for this guide is a working installation of Ubuntu 18.04 "Bionic Beaver". If using a different version of Ubuntu, be sure to install the correct version of ROS. 
+This page will take you through the basics of installing ROS as well as the python dependencies required for the rplidar_detection script. The prerequisite for this guide is a working installation of Ubuntu 18.04 "Bionic Beaver", either via dual boot or virtual machine. If using a different version of Ubuntu, be sure to install the correct version of ROS. 
 
 ## Installing ROS
 **Prerequisite: Ubuntu 18.04 ("Bionic Beaver")**
 
 Note: This should already be set up on the KSU Makerspace computer.
 
-*What is ROS?*
+**What is ROS?**
 
 http://wiki.ros.org/ROS/Introduction
 
@@ -16,12 +16,14 @@ This script is built with ROS Melodic in mind. [The official installation guide 
 
 Start with an apt-get update and upgrade. This will ensure that the packages on your system are up to date:
 
-HINT: The terminal can be found in the app drawer under "Utilities". Alternatively, a terminal can be opened with the shortcut CTRL-ALT-T.
+Note the commands in the block below. The first command ends with "&& \ ". This tells the terminal to run the next line upon completion of the first. For ease of use, you can copy and paste all of these lines into the terminal at once. If something doesn't work, find the problematic command by pasting one line at a time.
 
-Copy the following block and paste it into the terminal with CTRL-Shift-V. These are two individual commands, however the "&& \ " runs the next line upon the completion of each command.
+Copy the following block and paste it into the terminal with CTRL-Shift-V. 
 
     sudo apt-get update && \
     sudo apt-get upgrade
+
+HINT: The terminal can be found in the app drawer under "Utilities". Alternatively, a terminal can be opened with the shortcut CTRL-ALT-T.
 
 Next, install ROS. This block combines each step. 
 
