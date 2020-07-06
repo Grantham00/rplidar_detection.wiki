@@ -1,1 +1,1 @@
-f
+The code in this script has been heavily commented with the goal of being easy to understand. Some quick notes: 
