@@ -38,7 +38,17 @@ Copy the following block and paste it into the terminal with CTRL-Shift-V
     echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc && \
     source ~/.bashrc
 
-Next, we need to set up a catkin workspace. Catkin is ROS's build system, used to compile packages. [See Section 1 of this ROS Wiki page for more info.](http://wiki.ros.org/catkin/conceptual_overview#Overview)
+Finally, we need to set up a catkin workspace. Catkin is ROS's build system. It used to compile ROS packages. [See Section 1 of this ROS Wiki page for more info.](http://wiki.ros.org/catkin/conceptual_overview#Overview)
+
+Copy the following block and paste it into the terminal with CTRL-Shift-V. 
+
+    mkdir -p ~/catkin_ws/src
+    cd ~/catkin_ws/
+    catkin_make
+
+Upon successful completion of the catkin_make command, the ~/catkin_ws/ directory should contain three folders: build, devel, and src. You can confirm this with either the <ls> command in the ~/catkin_ws directory, or simply navigate to the directory with the Ubuntu file explorer.
+
+If catkin_make failed, try rebooting, using a new terminal, or rerun the command <source ~/.bashrc> command from the previous step.
 
 Done!
 
