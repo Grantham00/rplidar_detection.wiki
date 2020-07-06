@@ -46,9 +46,9 @@ Copy the following block and paste it into the terminal with CTRL-Shift-V.
     cd ~/catkin_ws/
     catkin_make
 
-Upon successful completion of the catkin_make command, the ~/catkin_ws/ directory should contain three folders: build, devel, and src. You can confirm this with either the <ls> command in the ~/catkin_ws directory, or simply navigate to the directory with the Ubuntu file explorer.
+Upon successful completion of the catkin_make command, the ~/catkin_ws/ directory should contain three folders: build, devel, and src. You can confirm this with either the `ls` command in the ~/catkin_ws directory, or simply navigate to the directory with the Ubuntu file explorer.
 
-If catkin_make failed, try rebooting, using a new terminal, or rerun the command <source ~/.bashrc> command from the previous step.
+If catkin_make failed, try rebooting, using a new terminal, or rerun the command `source ~/.bashrc` command from the previous step.
 
 Done!
 
