@@ -1,3 +1,8 @@
+Using a new terminal, download rplidar_detection from this github page to the documents folder
+
+     cd ~/Documents/ &&\
+     git clone https://github.com/Grantham00/rplidar_detection.git
+
 Before we can run our script, let's ensure that the RPLIDAR device and driver are working correctly. Check the device version (A1, A2, A3) on the bottom of the device.
 
 Running the robopeak/rplidar_ros driver with rviz:
@@ -57,15 +62,3 @@ Put simply, the robopeak/rplidar_ros driver talks to the rplidar device on the s
 `CTRL-C` the terminal to kill the echo of '\scan'.
 
 To recap, our rplidar_detection script requires the robopeak/rplidar_ros driver to be publishing scan messages to the `\scan` topic. If `\scan` is not listed in `rostopic list` or if `\scan` is not actively publishing anything, our detection script will fail. 
-
-Home stretch! we are ready to run our script.
-Using a new terminal, download rplidar_detection from this github page to the documents folder
-
-     cd ~/Documents/ &&\
-     git clone https://github.com/Grantham00/rplidar_detection.git
-
-There are two files in this project: RPLidar_Scan.py is the main script, while RPLFucntions.py contains a series of helper functions. We want to run the the main script.
-
-     python RPLidar_Scan.py
-
-Our script will open a plot in a new window. Detected points are plotted as stars. Our script attempts to divide the data into segments, indicated by alternating colors, and attempts to find lines and corners from the intersection of lines. These landmarks could be used for localization.
