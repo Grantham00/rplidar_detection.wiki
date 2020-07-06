@@ -35,23 +35,7 @@ Open a new terminal and run
 
 `rostopic list`
 
-This command lists current topics. /scan should be in this list if the driver is running correctly.
-
-Read the topic
-
-Now while that's running, 
-
-Download rplidar_detection from this github page to the documents folder
-
-     roslaunch rplidar_ros rplidar_a3.launch
-
-The rplidar device should start spinning. Let's look at the data directly from the terminal:
-
-Open a new terminal and run
-
-`rostopic list`
-
-This command lists current topics. /scan should be in this list if the driver is running correctly.
+This command lists current topics. `/scan` should be in this list if the driver is running correctly.
 
 We can listen to the messages on this topic with 
 
@@ -59,8 +43,8 @@ We can listen to the messages on this topic with
 
 The terminal is now echoing out scan messages. It will be a scrolling wall of numbers too fast to read. If the scrolling freezes or nothing shows up, the device may have disconnected and the above `roslaunch` command in the previous step should be killed and restarted.
 
-Put simply, the robopeak/rplidar_ros driver talks to the rplidar device on the serial port, ingests and parses the data that it produces, packages the data into the [ROS laserscan message type](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/LaserScan.html), and publishes the message on the topic `\scan`.
+Put simply, the robopeak/rplidar_ros driver talks to the rplidar device on the serial port, ingests and parses the data that it produces, packages the data into the [ROS laserscan message format](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/LaserScan.html), and publishes the message on the topic `\scan`. 
 
-`CTRL-C` the terminal to kill the echo of '\scan'.
+`CTRL-C` the terminal to kill the echo of '\scan'.We have viewed the data in the terminal and the visualized data in rviz. Remember, this stream of data is always running in the background, while we can have our program (or theoretically many programs) can subscribe to this topic to access the data.
 
-To recap, our rplidar_detection script requires the robopeak/rplidar_ros driver to be publishing scan messages to the `\scan` topic. If `\scan` is not listed in `rostopic list` or if `\scan` is not actively publishing anything, our detection script will fail. 
+To recap, our rplidar_detection script requires the robopeak/rplidar_ros driver to be publishing scan messages to the `\scan` topic. If `\scan` is not listed in `rostopic list` or if `\scan` is not actively publishing anything, our detection script will fail. We have viewed the data in the terminal and the visualized data in rviz. Remember, this stream of data is always running in the background, while we can have our program (or theoretically many programs) can subscribe to this topic to access the data.
