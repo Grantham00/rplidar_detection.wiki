@@ -6,7 +6,7 @@ This page will take you through the basics of installing ROS as well as the pyth
 
 Note: This should already be set up on the KSU Makerspace computer.
 
-#What is ROS?
+*What is ROS?*
 
 http://wiki.ros.org/ROS/Introduction
 
