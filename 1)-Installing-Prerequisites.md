@@ -38,6 +38,8 @@ Copy the following block and paste it into the terminal with CTRL-Shift-V
     echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc && \
     source ~/.bashrc
 
+Next, we need to set up a catkin workspace. Catkin is ROS's build system, used to compile packages. [See Section 1 of this ROS Wiki page for more info.](http://wiki.ros.org/catkin/conceptual_overview#Overview)
+
 Done!
 
 ## Installing Python Packages
@@ -67,7 +69,7 @@ Copy the following block and paste it into the terminal with CTRL-Shift-V
 
     cd ~/home/catkin_ws/src
 
-Now that you're here, clone the RPLIDAR Github repository 
+Now using the same terminal, clone the RPLIDAR Github repository.
 
     git clone https://github.com/robopeak/rplidar_ros.git
 
