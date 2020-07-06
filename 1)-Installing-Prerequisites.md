@@ -30,15 +30,12 @@ Copy the following block and paste it into the terminal with CTRL-Shift-V
 
 Done!
 
-## Installing Python Dependencies
+## Installing Python Packages
 **Prerequisite: Python (installed by default in Ubuntu)**
 
 Note: This should already be set up on the KSU Makerspace machine.
 
-
-Python is installed by default in Ubuntu 18.04
-
-Python packages are additional libraries and extensions that can be downloaded and implemented in your code. Rospy is installed when ROS is installed. Numpy and Matplotlib are included in the Sceintific Python Distribution. Others are standard and builtin.
+Python packages are additional libraries and extensions that can be downloaded and implemented in your code. Rospy is installed when ROS is installed. Numpy and Matplotlib are included in the Scientific Python Distribution:
 
 Copy the following block and paste it into the terminal with CTRL-Shift-V
 
