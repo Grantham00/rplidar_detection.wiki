@@ -1,7 +1,7 @@
 The code in this script has been heavily commented with the goal of being easy to understand. That being said, we didn't know python ourselves when we wrote this. It is written more as a top-to-bottom script MATLAB style than a proper object-oriented program. 
 
 Below is a screenshot of the `scanvals` variable as viewed within the Spyder IDE:
-[scanvals](https://i.imgur.com/IGfPVR3.png)
+![scanvals](https://i.imgur.com/IGfPVR3.png)
 
 Scan data is stored as a 2D array. Each row represents one point in the lidar scan. Any additional attributes for the points are added in the form of a new column. The data layout is as follows:
 
