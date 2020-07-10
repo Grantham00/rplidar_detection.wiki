@@ -33,6 +33,7 @@ OR
 -The absolute value of the change in y is greater than the absolute value of the change in x.
 
 The results are as follows:
+
 ![splitSeg](https://thumbs.gfycat.com/AnguishedEnchantingGiantschnauzer-small.gif)
 
 
