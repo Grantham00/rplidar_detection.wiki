@@ -15,3 +15,8 @@ Column 2: Range - This is the distance of the point from the sensor to the detec
 
 Column 3: Segment - This is a calculated value not returned by the sensor. Our segmenting algorithm attempts to distinguish groups of points from each other. Points that share the same value in column 3 belong to the same segment. When `scanvals` is created, all points are given a value of zero on this column. The segment values are calculated in a later method, `segment` or `splitseg`. 
 
+###Segmentation
+
+Segmentation is an important task in object detection. In order to distinguish features from each other, groups of points must be separated form each other. There are many approaches to this problem, some more appropriate than others depending on what type of features the user wants to detect. 
+
+In this script, we take a simplistic approach: given a set of points and a threshold value `segthreshold` (default 150), we ascend through the scan values and increment the segment number every time the next point is more than 150mm farther or closer to the sensor than the previous point. Observe the relationship between the values in Column 2 (Range) and Column 3 (Segment) in the screenshot above.
