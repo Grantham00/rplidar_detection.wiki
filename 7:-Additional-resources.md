@@ -10,4 +10,5 @@ https://www.theconstructsim.com/robotigniteacademy_learnros/ros-courses-library/
 The book Introduction to Autonomous Mobile Robots by Scaramuzza, Davide, Siegwart, Roland is an excellent resource. It is one of the recommended books for MTRE 3710 Mechatronics Fundamentals.
 
 ISBN-13: 978-0262015356
+
 ISBN-10: 0262015358
