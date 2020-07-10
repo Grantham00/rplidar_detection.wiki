@@ -43,6 +43,8 @@ We highly encourage you to think of a way to segment lidar points yourself. Pick
 
 ### Object Detection
 
-This script was written with the goal of detecting walls and corners. This is achieved using a simple linear regression on the points. We also obtain the r value aka "goodness of fit" to determine how well the line of best fit actually fits. Through testing, we selected an arbitrary threshold beneath which a group of points decidedly does not form a line.
+This script was written with the goal of detecting walls and corners. This is achieved using simple linear regression on the points. We also obtain the r value aka "goodness of fit" to determine how well the line of best fit actually fits. Through testing, we selected an arbitrary threshold beneath which a group of points decidedly does not form a line.
+
+![Simple Linear Regression](https://www.wired.com/images_blogs/wiredscience/2011/01/LaTeXiT-1-20.jpg)
 
 Challenge: What other shapes can you detect? A self driving car may need to detect objects to localize itself. Can you take a segment of points and determine if it forms a circular arc? 
