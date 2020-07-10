@@ -21,6 +21,8 @@ Segmentation is an important task in object detection. In order to distinguish f
 
 In this script, we take a simplistic approach: given a set of points and a threshold value `segthreshold` (default 150), we ascend through the scan values and increment the segment number every time the next point is more than 150mm farther or closer to the sensor than the previous point. Observe the relationship between the values in Column 2 (Range) and Column 3 (Segment) in the screenshot above. This segmenting strategy looks as follows:
 
+![segthreshold](https://thumbs.gfycat.com/LiquidTerribleHuia-small.gif)
+
 It does a pretty good job distinguishing features from each other in the room, however it does not do well at separating the walls. This may be important if the feature the user wants to find is the corners of the walls. We could check for corners after the fact, but is there a different segmentation approach that will separate adjacent walls from each other in one go?
 
 Observe lines  66 and 67 in RPLidar_Scan.py. At this point in the script, the point data has been brought and stored in `scanvals`. Line 66 calls `rpl.segment`. This is the "threshold" approach described above. However line 67, commented out, calls `rpl.splitSeg`. Commenting line 67 `rpl.segment` and Un-commenting `rpl.splitSeg` will use an alternate segmenting algorithm:
@@ -31,6 +33,8 @@ OR
 -The absolute value of the change in y is greater than the absolute value of the change in x.
 
 The results are as follows:
+![splitSeg](https://thumbs.gfycat.com/AnguishedEnchantingGiantschnauzer-small.gif)
+
 
 This algorithm does a pretty good job separating adjacent walls from each other! However, it is less good at grouping objects that are not walls. On top of that, the algorithm seems to break down as the walls approach 45 degree angles. Why is that?
 
