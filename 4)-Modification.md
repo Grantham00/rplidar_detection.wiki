@@ -37,6 +37,6 @@ The results are as follows:
 ![splitSeg](https://thumbs.gfycat.com/AnguishedEnchantingGiantschnauzer-small.gif)
 
 
-This algorithm does a pretty good job separating adjacent walls from each other! However, it is less good at grouping objects that are not walls. On top of that, the algorithm seems to break down as the walls approach 45 degree angles. Why is that?
+This algorithm does a pretty good job separating adjacent walls from each other! However, it is less good at grouping objects that are not walls. On top of that, the algorithm seems to break down as the angles of the walls approach 45 degrees. Why is that?
 
 We highly encourage you to think of a way to segment lidar points yourself. Pick up a pencil and paper and brainstorm. Is a combination of different methods appropriate? Are there edge cases when your method breaks down, and if so is it a big deal? Think of a method, write it, and try it! Comment out lines 66 and 67 of RPLidar_Scan.py and write your own function. The Numpy library for Python captures almost all of MATLAB's functionality for python! Use the [Numpy Reference](https://numpy.org/doc/stable/reference/index.html) and explore the functions available to you. ***Important: In order to plug in seamlessly with the rest of the script, your segmenting algorithm must group the values in `scanvals` together by modifying Column 3 so that points that belong to the same segment share the same value in Column 3.*** 
