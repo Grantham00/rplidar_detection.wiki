@@ -15,8 +15,23 @@ Column 2: Range - This is the distance of the point from the sensor to the detec
 
 Column 3: Segment - This is a calculated value not returned by the sensor. Our segmenting algorithm attempts to distinguish groups of points from each other. Points that share the same value in column 3 belong to the same segment. When `scanvals` is created, all points are given a value of zero on this column. The segment values are calculated in a later method, `segment` or `splitseg`. 
 
-###Segmentation
+### Segmentation
 
 Segmentation is an important task in object detection. In order to distinguish features from each other, groups of points must be separated form each other. There are many approaches to this problem, some more appropriate than others depending on what type of features the user wants to detect. 
 
-In this script, we take a simplistic approach: given a set of points and a threshold value `segthreshold` (default 150), we ascend through the scan values and increment the segment number every time the next point is more than 150mm farther or closer to the sensor than the previous point. Observe the relationship between the values in Column 2 (Range) and Column 3 (Segment) in the screenshot above.
+In this script, we take a simplistic approach: given a set of points and a threshold value `segthreshold` (default 150), we ascend through the scan values and increment the segment number every time the next point is more than 150mm farther or closer to the sensor than the previous point. Observe the relationship between the values in Column 2 (Range) and Column 3 (Segment) in the screenshot above. This segmenting strategy looks as follows:
+
+It does a pretty good job distinguishing features from each other in the room, however it does not do well at separating the walls. This may be important if the feature the user wants to find is the corners of the walls. We could check for corners after the fact, but is there a different segmentation approach that will separate adjacent walls from each other in one go?
+
+Observe lines  66 and 67 in RPLidar_Scan.py. At this point in the script, the point data has been brought and stored in `scanvals`. Line 66 calls `rpl.segment`. This is the "threshold" approach described above. However line 67, commented out, calls `rpl.splitSeg`. Commenting line 67 `rpl.segment` and Un-commenting `rpl.splitSeg` will use an alternate segmenting algorithm:
+
+`rpl.splitSeg` is defined on line  instead of determining segments based on change in distance from sensor, we increment the segment based on line 89 of RPLFunctions.py. It works as follows: given the x,y coordinates of each detected point,determined from `scanvals`, iterate the segment when either:
+-The absolute value of the change in x is greater than the absolute value of the change in y.
+OR
+-The absolute value of the change in y is greater than the absolute value of the change in x.
+
+The results are as follows:
+
+This algorithm does a pretty good job separating adjacent walls from each other! However, it is less good at grouping objects that are not walls. On top of that, the algorithm seems to break down as the walls approach 45 degree angles. Why is that?
+
+We highly encourage you to think of a way to segment lidar points yourself. Pick up a pencil and paper and brainstorm. Is a combination of different methods appropriate? Are there edge cases when your method breaks down, and if so is it a big deal? Think of a method, write it, and try it! Comment out lines 66 and 67 of RPLidar_Scan.py and write your own function. The Numpy library for Python captures almost all of MATLAB's functionality for python! Use the [Numpy Reference](https://numpy.org/doc/stable/reference/index.html) and explore the functions available to you. **In order to plug in seamlessly with the rest of the script, your segmenting algorithm must group the values in `scanvals` together by modifying Column 3 so that points that belong to the same segment share a number in Column 3.** 
