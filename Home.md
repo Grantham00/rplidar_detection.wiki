@@ -4,4 +4,4 @@ This wiki is written with a high level of detail with the goal of being accessib
 
 
 
-[Next: Installing Prerequisites]((https://github.com/Grantham00/rplidar_detection/wiki/1)-Installing-Prerequisites))
+[Next: Installing Prerequisites](https://github.com/Grantham00/rplidar_detection/wiki/1)-Installing-Prerequisites)
