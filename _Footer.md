@@ -1,1 +1,0 @@
-Next: ![1) Installing Prerequisites](https://github.com/Grantham00/rplidar_detection/wiki/1)-Installing-Prerequisites)
