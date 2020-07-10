@@ -40,3 +40,9 @@ The results are as follows:
 This algorithm does a pretty good job separating adjacent walls from each other! However, it is less good at grouping objects that are not walls. On top of that, the algorithm seems to break down as the angles of the walls approach 45 degrees. Why is that?
 
 We highly encourage you to think of a way to segment lidar points yourself. Pick up a pencil and paper and brainstorm. Consider what type of objects you want to detect. Is a combination of different methods appropriate? Are there edge cases when your method breaks down, and if so is it a big deal? Think of a method, write it, and try it! Comment out lines 66 and 67 of RPLidar_Scan.py and write your own function. The Numpy library for Python captures almost all of MATLAB's functionality for python! Use the [Numpy Reference](https://numpy.org/doc/stable/reference/index.html) and explore the functions available to you. ***Important: In order to plug in seamlessly with the rest of the script, your segmenting algorithm must group the values in `scanvals` together by modifying Column 3 so that points that belong to the same segment share the same value in Column 3.*** 
+
+### Object Detection
+
+This script was written with the goal of detecting walls and corners. This is achieved using a simple linear regression on the points. We also obtain the r value aka "goodness of fit" to determine how well the line of best fit actually fits. Through testing, we selected an arbitrary threshold beneath which a group of points decidedly does not form a line.
+
+Challenge: What other shapes can you detect? A self driving car may need to detect objects to localize itself. Can you take a segment of points and determine if it forms a circular arc? 
