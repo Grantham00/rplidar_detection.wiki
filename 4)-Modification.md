@@ -1,6 +1,6 @@
 The code in this script has been heavily commented with the goal of being easy to understand. That being said, we didn't know python ourselves when we wrote this. It is written more as a top-to-bottom script MATLAB style than a proper object-oriented program. 
 
-**Scan Values**
+### Scan Values
 
 Below is a screenshot of the `scanvals` variable as viewed within the Spyder IDE:
 ![scanvals](https://i.imgur.com/IGfPVR3.png)
