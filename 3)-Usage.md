@@ -1,4 +1,4 @@
-There are two files in this project: RPLidar_Scan.py is the main script, while RPLFucntions.py contains a series of helper functions. We want to run the the main script.
+There are two files in this project: RPLidar_Scan.py is the main script, while RPLFucntions.py contains a set of functions. We want to run the the main script.
 
      python RPLidar_Scan.py
 
