@@ -19,10 +19,10 @@ Start with an apt-get update and upgrade. This will ensure that the packages on 
 Note the commands in the block below. The first command ends with "&& \ ". This tells the terminal to run the next line upon completion of the first. For ease of use, you can copy and paste all of these lines into the terminal at once. If something doesn't work, find the problematic command by pasting one line at a time.
 
 Copy the following block and paste it into the terminal with CTRL-Shift-V. 
-
-    sudo apt-get update && \
-    sudo apt-get upgrade
-
+```
+sudo apt-get update && \
+sudo apt-get upgrade
+```
 HINT: The terminal can be found in the app drawer under "Utilities". Alternatively, a terminal can be opened with the shortcut CTRL-ALT-T.
 
 Next, install ROS. This block combines each step. 
