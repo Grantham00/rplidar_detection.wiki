@@ -15,3 +15,5 @@ This sets the segmenting threshold to 200mm. Observe the colors in the plot when
 This segmentation algorithm is rudimentary - it simply looks for a sudden change in points' locations. There are many more robust segmentation algorithms with varying complexity. Research 2D Lidar Segmentation!
 
 
+
+[Next: Modification](https://github.com/Grantham00/rplidar_detection/wiki/4:-Modification)
