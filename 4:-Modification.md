@@ -28,8 +28,11 @@ It does a pretty good job distinguishing features from each other in the room, h
 Observe lines  66 and 67 in RPLidar_Scan.py. At this point in the script, the point data has been brought and stored in `scanvals`. Line 66 calls `rpl.segment`. This is the "threshold" approach described above. However line 67, commented out, calls `rpl.splitSeg`. Commenting line 67 `rpl.segment` and Un-commenting `rpl.splitSeg` will use an alternate segmenting algorithm.
 
 `rpl.splitSeg` works as follows: instead of determining segments based on change in distance from sensor, we increment the segment based on line 89 of RPLFunctions.py. It works as follows: given the x,y coordinates of each detected point,determined from `scanvals`, iterate the segment when either:
+
 -The absolute value of the change in x is greater than the absolute value of the change in y.
+
 OR
+
 -The absolute value of the change in y is greater than the absolute value of the change in x.
 
 The results are as follows:
