@@ -48,3 +48,7 @@ This script was written with the goal of detecting walls and corners. This is ac
 ![Simple Linear Regression](https://www.wired.com/images_blogs/wiredscience/2011/01/LaTeXiT-1-20.jpg)
 
 Challenge: What other shapes can you detect? Can you take a segment of points and determine if it forms a circular arc? Code it and test it!
+
+
+
+[Next: Shortcomings and Lessons Learned](https://github.com/Grantham00/rplidar_detection/wiki/5:-Shortcomings-and-Lessons-Leanrned)
