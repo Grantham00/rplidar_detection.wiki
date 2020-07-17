@@ -23,3 +23,5 @@ If nothing at all is listed, the hardware is not detected. If only ttyUSB1 is de
 If ttyUSB0 is the only device listed from the `ls` command above, there may be a permissions issue. Try
 
 `sudo chmod 666 /dev/ttyUSB0`
+
+[Next: Additional Resources](https://github.com/Grantham00/rplidar_detection/wiki/7:-Additional-resources)
