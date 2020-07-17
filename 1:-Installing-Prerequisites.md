@@ -90,3 +90,6 @@ Copy the following block and paste it into the terminal with CTRL-Shift-V
     catkin_make
 
 Done!
+
+
+[Next: Download and Setup](https://github.com/Grantham00/rplidar_detection/wiki/2:-Download-and-Setup)
